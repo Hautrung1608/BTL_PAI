@@ -1,0 +1,17 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Mô hình ONNX (chương trình tự tải khi chạy lần đầu)
+models/
+
+# Dữ liệu cá nhân: ảnh khuôn mặt, CSDL điểm danh, báo cáo xuất ra
+data/
+
+# IDE / hệ điều hành
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
